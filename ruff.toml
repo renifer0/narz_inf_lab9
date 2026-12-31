@@ -1,0 +1,11 @@
+[lint]
+select = ["ALL"]
+ignore = [
+    "COM812",  # konflikt z ruff format
+    "ISC001",  # konflikt z ruff format
+    "D203",    # konflikt z D211
+    "D213",    # konflikt z D212
+    "T201",    # użycie print() w skrypcie demo
+    "PLR2004", # magiczne liczby w kodzie demo
+    "S311",    # random.randint() (niekryptograficzny PRNG)
+]

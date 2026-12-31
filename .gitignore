@@ -2,3 +2,7 @@ venv/
 __pycache__/
 .coverage
 htmlcov/
+.venv/
+.ruff_cache/
+.pytest_cache/
+tmp_summary.txt
